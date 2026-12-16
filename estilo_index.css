@@ -22,7 +22,7 @@ body {
     align-items: center;
     text-align: center;
     flex-direction: column; /*column ou row (linha)*/
-    gap: 15px; /*respiro entre os textos*/
+    gap: 0px; /*respiro entre os textos*/
     font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
