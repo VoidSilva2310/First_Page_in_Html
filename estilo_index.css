@@ -1,80 +1,70 @@
 body {
-    background-color: #48909C;
+    background-color: rgb(59, 59, 59);
 }
 
-* {
+* { /* esse * se refere a página toda*/
     margin: 0;
+    padding: 0; /*é o espaçamento interno de um elemento, ou seja, a distância entre o conteúdo (como um texto ou uma imagem) e a borda desse elemento*/
+    box-sizing: border-box; /*Garante que, se você adicionar um padding dentro da sua .topo no futuro, ela não estoure os 100% de largura nem crie uma barra de rolagem horizontal*/
 }
 
-#topo-principal {
-    background-color: #4F489C;
-    display: flex;
-    justify-content: center;
-    align-items: center;
 
-    h1 {
-
-        color: #000000;
-
-    }
+#decoracao_principal {
+    background-image: linear-gradient(to bottom, #0F2B66, #2C0F66 );
+    color: aliceblue;
+    text-align: center;
+    width: 100%; /*ocupa 100% de seu elemento, ex: uma div*/
     height: 250px;
-}
+    font-size: 24px;
 
-nav {
-    padding: 30px;
-    display: flex;
-    justify-content: center;
-}
-
-li {
-    padding: 15px;
-}
-
-a:active, a:visited {
-    color: #313AB7;
-}
-
-#maior {
     display: flex;
     justify-content: center;
     align-items: center;
-    padding: 15px;
+    text-align: center;
+    flex-direction: column; /*column ou row (linha)*/
+    gap: 15px; /*respiro entre os textos*/
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }
 
-#a {
-        background-color: rgba(255, 0, 0, 0.5);
-        border-radius: 20px;
-        width: 300px;
-        height: 150px;
-        margin-right: 20px;
+#decoracao_principal h1 {
+    font-size: 50px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+    
 
+#imgs {
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+    gap: 35px;
+
+    .card {
         display: flex;
-        justify-content: center;
-        align-items: center ;
         flex-direction: column;
+        align-items: center;
+        gap: 10px;
+    }
+    
+    .card img {
+        display: flex;
+        align-items: center;
+        width: 400px;
+        height: 300px;
+        object-fit: cover; /* Evita que a imagem fique esticada ou achatada */
+        border-radius: 10px;
+        margin-left: 20px;
     }
 
-#b {
-        background-color: rgba(0, 0, 255, 0.5);
-        border-radius: 20px;
-        width: 300px;
-        height: 150px;
-        margin-right: 20px;
-
-        display: flex;
-        justify-content: center;
-        align-items: center ;
-        flex-direction: column;
+    .card a {
+        color: aliceblue;
+        text-align: center;
     }
 
-#c {
-        background-color: rgba(0, 128, 0, 0.507);   
-        border-radius: 20px;
-        width: 300px;
-        height: 150px;
-
-        display: flex;
-        justify-content: center;
-        align-items: center ;
-        flex-direction: column;
+    .card a:hover {
+        color: aquamarine;
+        font-size: 30px;
     }
+
+
+
+}
